@@ -36,6 +36,21 @@ Configure S3cmd: `s3cmd --configure`
 npm run lint
 ```
 
+## Accessibility
+
+`npm run lint:code` checks Astro markup as well as the TypeScript sources.
+To scan the built pages, install Chromium once and run the tests after a build.
+
+```sh
+npx playwright install chromium
+npm run build
+npm test
+```
+
+The tests start a local Astro preview and stop it when finished. Each HTML
+file in `dist/` gets its own axe scan. A failure lists the rule, affected
+elements and a link to the rule's documentation.
+
 ## Local Server
 
 ```sh
