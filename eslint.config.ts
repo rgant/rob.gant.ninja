@@ -29,6 +29,7 @@ export default defineConfig(
   stylistic.configs.all,
   tseslintConfigs.all,
   eslintAstroConfigs.all,
+  eslintAstroConfigs['jsx-a11y-recommended'],
   importX.flatConfigs.recommended,
   importX.flatConfigs.typescript,
   perfectionistConfigs['recommended-natural'],
@@ -760,7 +761,7 @@ export default defineConfig(
     },
   },
   {
-    files: [ 'astro.config.ts', 'src/scripts/server/**/*.ts' ],
+    files: [ 'astro.config.ts', 'src/scripts/server/**/*.ts', 'src/tests/**/*.spec.ts' ],
     rules: { 'import-x/no-nodejs-modules': 'off' },
   },
   {
